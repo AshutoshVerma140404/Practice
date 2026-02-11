@@ -1,8 +1,12 @@
-function main(){
-    const name = 'Ashutosh Verma';
-    function sayMyName(){
-        console.log(name);
+const myname = document.getElementById("name");
+const button = document.getElementById("clickMe");
+function makeCounter(){
+    let count=1;
+    function increment(){
+        console.log(count++);
     }
-    return sayMyName();
+    return increment;
 }
-main();
+
+const counter1 = makeCounter();
+counter1();
